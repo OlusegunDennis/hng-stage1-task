@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Dennis HNG Stage 1</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/icons/favicon.jpeg" />
+</head>
+<body>
+  <main data-testid="test-about-page" class="about-section">
+
+    <!-- Fancy Back Button Wrapper -->
+    <div class="back-button-wrapper">
+      <button type="button" class="back-button fancy-button" onclick="history.back()" data-testid="test-back-button">
+        <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 3l-5 5 5 5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Back
+      </button>
+    </div>
+
+    <h1>About Me</h1>
+
+    <section data-testid="test-about-bio">
+      <h2>Bio</h2>
+      <p>My name is Olusegun Dennis, a passionate frontend developer currently participating in the HNG Internship. I enjoy turning ideas into user-friendly digital experiences and constantly improving my coding skills.</p>
+    </section>
+
+    <section data-testid="test-about-goals">
+      <h2>Goals in this Program</h2>
+      <p>My primary goal is to become a highly skilled frontend developer, learn modern best practices, collaborate with peers, and complete all HNG tasks successfully to reach the final stage.</p>
+    </section>
+
+    <section data-testid="test-about-confidence">
+      <h2>Areas of Low Confidence</h2>
+      <p>Sometimes I feel less confident about CSS animations and accessibility standards, but I am practicing daily and learning from resources provided during the program.</p>
+    </section>
+
+    <section data-testid="test-about-future-note">
+      <h2>Note to Future Self</h2>
+      <p>Stay consistent, keep improving, and remember that every small progress adds up. Your dedication and hard work will make you one of the top graduates.</p>
+    </section>
+
+    <section data-testid="test-about-extra">
+      <h2>Extra Thoughts</h2>
+      <p>This internship has been a great experience so far. It’s helping me build discipline, consistency, and technical strength.</p>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="Go to top">
+      <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 3L3 8H5V13H11V8H13L8 3Z" fill="currentColor"/>
+      </svg>
+    </button>
+
+  </main>
+  <script>
+    // Back to top button functionality
+    document.addEventListener('DOMContentLoaded', function() {
+      const backToTopButton = document.getElementById('backToTop');
+      
+      // Show/hide button based on scroll position
+      window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+          backToTopButton.style.display = 'block';
+        } else {
+          backToTopButton.style.display = 'none';
+        }
+      });
+      
+      // Scroll to top when button is clicked
+      backToTopButton.addEventListener('click', function() {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
